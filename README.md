@@ -1,4 +1,4 @@
-# Is it really the worst time to look for a data job in Sydney?
+# Is it Really the Worst Time to Look for a Data Job in Sydney?
 ## Question
 Have data and analyst job ads in NSW fallen more than job ads overall? Which roles are holding up, and when do ads peak?
 ## Data
