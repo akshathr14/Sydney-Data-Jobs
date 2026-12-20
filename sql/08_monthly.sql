@@ -70,3 +70,4 @@ SELECT
     round(100.0 * (ads - ads_year_ago) / ads_year_ago, 1) AS yoy_pct
 FROM with_lag
 ORDER BY month DESC, series;
+
