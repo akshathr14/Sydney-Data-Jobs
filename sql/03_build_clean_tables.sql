@@ -1,3 +1,4 @@
+DROP TABLE IF EXISTS dim_role_group;
 DROP TABLE IF EXISTS fact_vacancies;
 DROP TABLE IF EXISTS dim_occupation;
 
